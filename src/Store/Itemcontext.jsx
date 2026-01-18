@@ -40,20 +40,20 @@ function setListitems(currentitem, action) {
 
 function ListitemContext({ children }) {
   const [Listitem, dispachlistitem] = useReducer(setListitems, [
-    {
-      id: "1",
-      image: "",
-      title: "traveling",
-      body: "im traveling and exploring world",
-      tags: ["traveling", "exploring", "toure"],
-    },
-    {
-      id: "2",
-      image: "",
-      title: "diving",
-      body: "im traveling and exploring world",
-      tags: ["traveling", "exploring", "toure"],
-    },
+    // {
+    //   id: "1",
+    //   image: "",
+    //   title: "traveling",
+    //   body: "im traveling and exploring world",
+    //   tags: ["traveling", "exploring", "toure"],
+    // },
+    // {
+    //   id: "2",
+    //   image: "",
+    //   title: "diving",
+    //   body: "im traveling and exploring world",
+    //   tags: ["traveling", "exploring", "toure"],
+    // },
   ]);
 
   const Deleteitem = (id) => {
